@@ -4,7 +4,7 @@ Utterances: 28 · repeats: 3 · today fixed to 2026-12-09
 
 | Metric | Value |
 |---|---|
-| Intent accuracy | 25/28 = 89% |
+| Intent accuracy | 27/28 = 96% |
 | patient_id accuracy | 1/1 = 100% |
 | visit_id accuracy | 1/1 = 100% |
 | department accuracy | 8/8 = 100% |
@@ -13,11 +13,9 @@ Utterances: 28 · repeats: 3 · today fixed to 2026-12-09
 | contact_method accuracy | 1/1 = 100% |
 | is_correction accuracy | 2/2 = 100% |
 | Hallucinated IDs | 0 |
-| Latency p50 | 1473.7 ms |
-| Latency p95 | 1938.2 ms |
+| Latency p50 | 1490.9 ms |
+| Latency p95 | 1961.5 ms |
 
 ## Errors
 
-- intent | 'my number is 9876500004': expected provide_info, got greet
-- intent | 'go ahead and submit it': expected confirm, got restart
-- intent | 'email me please': expected provide_info, got help
+- intent | 'go ahead and submit it': expected confirm, got provide_info
