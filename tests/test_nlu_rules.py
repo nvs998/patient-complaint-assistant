@@ -65,3 +65,12 @@ def test_short_intents(nlu, text, intent):
 def test_correction_flag(nlu):
     ex = nlu.extract("actually it was Thursday, not Tuesday")
     assert ex.is_correction and ex.visit_date.isoformat() == "2026-12-03"
+
+
+@pytest.mark.parametrize("text,is_confirm", [
+    ("go ahead and submit it", True), ("yes, please file it", True), ("looks good, submit it!", True),
+    ("please", False), ("thanks", False), ("yes but the date is wrong", False),
+    ("submit it and also change the date", False),
+])
+def test_chained_confirm_phrases(nlu, text, is_confirm):
+    assert (nlu.extract(text).intent == "confirm") is is_confirm

@@ -19,9 +19,13 @@ VISIT_ID_RE = re.compile(r"\bV[- ]?(\d{5})\b", re.I)
 TICKET_ID_RE = re.compile(r"\bCMP-?(\d{4})-?(\d{4})\b", re.I)
 PHONE_RE = re.compile(r"(?<!\d)(?:\+?91[- ]?)?([6-9]\d{9})(?!\d)")
 
+_CONFIRM_PHRASE = (r"(?:yes|yeah|yep|yup|y|sure|ok|okay|confirm(?:ed)?|correct|right|that'?s (?:right|correct)|"
+                   r"go ahead|submit(?: it)?|file it|please do|looks good|all good|perfect|"
+                   r"please|thanks|thank you)")
+# One or more confirm phrases chained with "and" / commas ("go ahead and submit it",
+# "yes, please file it"). Anything else in the message ("yes but the date is wrong") is not a confirm.
 CONFIRM_RE = re.compile(
-    r"^(yes|yeah|yep|yup|y|sure|ok|okay|confirm(ed)?|correct|right|that'?s (right|correct)|"
-    r"go ahead|submit( it)?|file it|please do|looks good|all good|perfect)\b[\s.!]*$", re.I)
+    rf"^(?!(?:please|thanks|thank you)[\s.!]*$){_CONFIRM_PHRASE}(?:\s*[,&]?\s*(?:and\s+)?{_CONFIRM_PHRASE})*\b[\s.!]*$", re.I)
 DENY_RE = re.compile(r"^(no|nope|nah|n|not yet|wait|hold on|don'?t submit|that'?s wrong|incorrect)\b", re.I)
 CANCEL_RE = re.compile(r"\b(cancel|forget it|never ?mind|quit|exit|stop|abort|don'?t want to complain)\b", re.I)
 RESTART_RE = re.compile(r"\b(start over|start again|new complaint|another complaint|restart|reset)\b", re.I)

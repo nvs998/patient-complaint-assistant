@@ -4,7 +4,7 @@ Utterances: 28 · repeats: 3 · today fixed to 2026-12-09
 
 | Metric | Value |
 |---|---|
-| Intent accuracy | 27/28 = 96% |
+| Intent accuracy | 28/28 = 100% |
 | patient_id accuracy | 1/1 = 100% |
 | visit_id accuracy | 1/1 = 100% |
 | department accuracy | 8/8 = 100% |
@@ -18,5 +18,4 @@ Utterances: 28 · repeats: 3 · today fixed to 2026-12-09
 
 ## Errors
 
-- intent | 'go ahead and submit it': expected confirm, got provide_info
 - category | 'the staff were so dismissive and nobody bothered to explain anything': expected staff_behaviour, got None
