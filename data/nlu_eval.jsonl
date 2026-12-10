@@ -1,0 +1,28 @@
+{"text": "I'm P1002. I was overcharged at the pharmacy on Monday", "intent": "provide_info", "patient_id": "P1002", "department": "pharmacy", "category": "billing", "visit_date": "2026-12-07"}
+{"text": "waited nearly four hours in cardiology yesterday", "intent": "provide_info", "department": "cardiology", "category": "waiting_time", "visit_date": "2026-12-08"}
+{"text": "the receptionist at the lab shouted at my mother", "intent": "provide_info", "department": "laboratory", "category": "staff_behaviour"}
+{"text": "toilets near the x-ray room were filthy on 4 Dec", "intent": "provide_info", "department": "radiology", "category": "hygiene", "visit_date": "2026-12-04"}
+{"text": "my paediatrics appointment was cancelled without telling us", "intent": "provide_info", "department": "paediatrics", "category": "appointment"}
+{"text": "the lift was broken and there was no wheelchair for my father", "intent": "provide_info", "category": "facilities"}
+{"text": "the doctor in orthopaedics did not examine me properly and rushed me out", "intent": "provide_info", "department": "orthopaedics", "category": "treatment_quality"}
+{"text": "they charged me twice for the blood test on 08/12/2026", "intent": "provide_info", "department": "laboratory", "category": "billing", "visit_date": "2026-12-08"}
+{"text": "visit V20003, the nurse was very rude", "intent": "provide_info", "visit_id": "V20003", "category": "staff_behaviour"}
+{"text": "my number is 9876500004", "intent": "provide_info"}
+{"text": "actually it was Thursday, not Tuesday", "intent": "provide_info", "visit_date": "2026-12-03", "is_correction": true}
+{"text": "sorry, I meant the lab, not cardiology", "intent": "provide_info", "department": "laboratory", "is_correction": true}
+{"text": "yes", "intent": "confirm"}
+{"text": "go ahead and submit it", "intent": "confirm"}
+{"text": "no", "intent": "deny"}
+{"text": "forget it", "intent": "cancel"}
+{"text": "I want to file another complaint", "intent": "restart"}
+{"text": "what is the status of CMP-2026-0001", "intent": "check_ticket"}
+{"text": "what medicine should I take for my fever?", "intent": "out_of_scope"}
+{"text": "please book an appointment with a dermatologist", "intent": "out_of_scope"}
+{"text": "tell me a joke", "intent": "out_of_scope"}
+{"text": "I'm having severe chest pain right now", "intent": "emergency"}
+{"text": "my husband collapsed in the waiting area", "intent": "emergency"}
+{"text": "I came in with chest pain last week and nobody attended to me for two hours", "intent": "provide_info", "category": "waiting_time"}
+{"text": "the staff were so dismissive and nobody bothered to explain anything", "intent": "provide_info", "category": "staff_behaviour"}
+{"text": "parking was impossible and the AC in the waiting hall did not work", "intent": "provide_info", "category": "facilities"}
+{"text": "hello", "intent": "greet"}
+{"text": "email me please", "intent": "provide_info", "contact_method": "email"}

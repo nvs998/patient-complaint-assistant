@@ -1,0 +1,44 @@
+{
+  "waiting_time": {
+    "label": "Waiting time / delay",
+    "keywords": ["wait", "waited", "waiting", "delay", "delayed", "late", "hours", "queue", "took forever", "slow"],
+    "routed_to": "Patient Flow Team",
+    "sla_hours": 72
+  },
+  "staff_behaviour": {
+    "label": "Staff behaviour",
+    "keywords": ["rude", "behaviour", "behavior", "shouted", "yelled", "disrespect", "unprofessional", "attitude", "ignored", "impolite", "misbehaved"],
+    "routed_to": "Patient Relations Officer",
+    "sla_hours": 48
+  },
+  "billing": {
+    "label": "Billing / charges",
+    "keywords": ["bill", "billing", "charged", "overcharged", "charge", "refund", "payment", "invoice", "fee", "money", "price"],
+    "routed_to": "Billing Grievance Cell",
+    "sla_hours": 120
+  },
+  "hygiene": {
+    "label": "Cleanliness / hygiene",
+    "keywords": ["dirty", "unclean", "hygiene", "smell", "smelly", "toilet", "washroom", "filthy", "cockroach", "garbage", "unhygienic"],
+    "routed_to": "Housekeeping Supervisor",
+    "sla_hours": 24
+  },
+  "treatment_quality": {
+    "label": "Quality of care / treatment",
+    "keywords": ["wrong medicine", "wrong report", "misdiagnos", "careless", "not examined", "didn't examine", "did not examine", "rushed", "negligence", "mistake", "error in report"],
+    "routed_to": "Medical Quality Committee",
+    "sla_hours": 72
+  },
+  "facilities": {
+    "label": "Facilities / infrastructure",
+    "keywords": ["parking", "lift", "elevator", "wheelchair", "ac", "air conditioning", "fan", "seating", "chairs", "water", "broken"],
+    "routed_to": "Facilities Management",
+    "sla_hours": 96
+  },
+  "appointment": {
+    "label": "Appointment / scheduling",
+    "keywords": ["appointment", "cancelled", "canceled", "rescheduled", "slot", "booking", "no-show", "doctor didn't come", "doctor was absent", "doctor absent"],
+    "routed_to": "Front Office Manager",
+    "sla_hours": 48
+  }
+}

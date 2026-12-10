@@ -1,0 +1,11 @@
+{
+  "cardiology": {"name": "Cardiology", "aliases": ["cardiology", "cardiac", "heart", "cardio"]},
+  "orthopaedics": {"name": "Orthopaedics", "aliases": ["orthopaedics", "orthopedics", "ortho", "bone", "fracture"]},
+  "general_medicine": {"name": "General Medicine", "aliases": ["general medicine", "general physician", "gp", "opd", "medicine"]},
+  "paediatrics": {"name": "Paediatrics", "aliases": ["paediatrics", "pediatrics", "child", "children", "kids"]},
+  "radiology": {"name": "Radiology", "aliases": ["radiology", "x-ray", "xray", "mri", "ct scan", "scan", "ultrasound"]},
+  "pharmacy": {"name": "Pharmacy", "aliases": ["pharmacy", "medicine counter", "chemist"]},
+  "emergency": {"name": "Emergency", "aliases": ["emergency", "casualty", "a&e", "er"]},
+  "billing": {"name": "Billing Desk", "aliases": ["billing desk", "billing counter", "cashier", "accounts"]},
+  "laboratory": {"name": "Laboratory", "aliases": ["laboratory", "lab", "blood test", "pathology", "sample collection"]}
+}

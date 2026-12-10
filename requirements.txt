@@ -1,0 +1,10 @@
+# Core (tested with Python 3.11 – 3.13)
+requests>=2.31        # Ollama HTTP client
+streamlit>=1.40       # chat UI
+pytest>=8.0           # tests
+
+# Optional
+# matplotlib>=3.8     # only for scripts/make_diagrams.py
+# transformers>=4.45  # only for LLM_BACKEND=hf
+# torch>=2.3          # only for LLM_BACKEND=hf
+# accelerate>=0.33    # only for LLM_BACKEND=hf (device_map="auto")
